@@ -1,0 +1,78 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "bool",
+						"name": "returnValue",
+						"type": "bool"
+					}
+				],
+				"name": "priceEvent",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint8",
+						"name": "inPrice",
+						"type": "uint8"
+					}
+				],
+				"name": "Checker",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "flag",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"marchlabs/event.sol": "valueAlert"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"marchlabs/event.sol": {
+			"keccak256": "0x2ef624bcced004af951ab420b2491ffa75af969cdc7b632daf06bef061cb4b13",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://d5cf1e67ec903640fff012f8ed8f3508d54218a0529e9ab27a48bc681a831cb0",
+				"dweb:/ipfs/QmSWAat1sd5yMPp41fXoVhgugkhDciSuibR45BTeTKHYsW"
+			]
+		}
+	},
+	"version": 1
+}

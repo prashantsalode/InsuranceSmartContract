@@ -1,0 +1,64 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "address payable",
+						"name": "_addr",
+						"type": "address"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"inputs": [],
+				"name": "callFF",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"marchlabs/fallback.sol": "test"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"marchlabs/fallback.sol": {
+			"keccak256": "0x8a2b144b5d3f3e2097a6c1fa1b705f13759b37c7bb375932653d7c3a6c4b2974",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://3e08171363e4f4fdf46fd7c5ddd645ae56fc25d63033249525168d06957ed98e",
+				"dweb:/ipfs/QmcMaLXLSGxtifJkfGTSxvUFZDLFH4sWBMcKRY5dVwT7Xm"
+			]
+		}
+	},
+	"version": 1
+}

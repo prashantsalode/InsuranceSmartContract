@@ -1,0 +1,78 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "balance",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_amount",
+						"type": "uint256"
+					}
+				],
+				"name": "withdrawmoney",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"marchlabs/errohandling.sol": "Errorhandlingb"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"marchlabs/errohandling.sol": {
+			"keccak256": "0xfda0b83e94ddadbf268b3163eaa0e6ac6f525572e5ed9ceabf8a3b5f36595d7c",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://2437f5d5b25a495dc5af91ec9637f5d4b2f01457e7ddeda1a88d96435dfec231",
+				"dweb:/ipfs/QmQV4nBhh58xC53uYzdC1d63foqk9jKXym944bCDwsLwXo"
+			]
+		}
+	},
+	"version": 1
+}

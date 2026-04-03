@@ -1,0 +1,126 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "x",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "y",
+						"type": "uint256"
+					}
+				],
+				"name": "MulN",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "x",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "y",
+						"type": "uint256"
+					}
+				],
+				"name": "SubN",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "x",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "y",
+						"type": "uint256"
+					}
+				],
+				"name": "addN",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "pure",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"marchlabs/implib.sol": "implib"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"marchlabs/Mathlibrary.sol": {
+			"keccak256": "0x39927e16b8fd9fb5c5c8fed4d4f776c8ea2aa983b32e5a2db4caf4791e73af95",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://03428f169eacf1c07204d6c5532bce2955a1e0af6e19c2959fb04b9552626291",
+				"dweb:/ipfs/QmTozNfVpsQoHVgb2Uq8x25tLE17kwKTvDqoa1TjrB3532"
+			]
+		},
+		"marchlabs/implib.sol": {
+			"keccak256": "0xa126f464f9353474ca7adb83e18e25462a2ae62760a5f128b19d8897e3b74869",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://779b41e8bc8f2af5b8532b83717f0770737d19623118e979fbfbe0c8630073b8",
+				"dweb:/ipfs/QmX4MPnKzkwaAbCLzyq8LLFoGhM6wcsJSg1uAHwfAzqrkq"
+			]
+		}
+	},
+	"version": 1
+}

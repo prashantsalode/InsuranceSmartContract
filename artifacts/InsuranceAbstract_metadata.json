@@ -1,0 +1,614 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "claimID",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "claimStatus",
+						"type": "string"
+					}
+				],
+				"name": "ClaimApproved",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "uint256",
+						"name": "policyID",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "claimID",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint120",
+						"name": "claimAmt",
+						"type": "uint120"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "claimReason",
+						"type": "string"
+					}
+				],
+				"name": "ClaimSubmitted",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "uint256",
+						"name": "policyID",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "polHoldName",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "polHoldAdd",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint120",
+						"name": "polPremAmt",
+						"type": "uint120"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint120",
+						"name": "polCovAmt",
+						"type": "uint120"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "polDuration",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "polStatus",
+						"type": "string"
+					}
+				],
+				"name": "PolicyIssued",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "uint256",
+						"name": "policyID",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "premID",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "premiumPaidStatus",
+						"type": "string"
+					}
+				],
+				"name": "PremiumPaid",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "policyID",
+						"type": "uint256"
+					},
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "policyStatus",
+						"type": "string"
+					}
+				],
+				"name": "StatusUpdated",
+				"type": "event"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "PolicyMap",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "polHolName",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "polHoldAdd",
+						"type": "string"
+					},
+					{
+						"internalType": "uint120",
+						"name": "polPremAmt",
+						"type": "uint120"
+					},
+					{
+						"internalType": "uint120",
+						"name": "polCovAmt",
+						"type": "uint120"
+					},
+					{
+						"internalType": "string",
+						"name": "polDuration",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "polStatus",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "claimID",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "premiumID",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "PolicyPremiumMap",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "policyID",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "premiumAmt",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "premiumPaidAmt",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "premiumStatus",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "premiumDate",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_claimID",
+						"type": "uint256"
+					}
+				],
+				"name": "approveClaim",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "claimID",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_policyID",
+						"type": "uint256"
+					}
+				],
+				"name": "getPolicy",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "HolderName",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "HoldrAddress",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "premiumamt",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "status",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "ClaimID",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "premiumID",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_polHoldName",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_polHoldAdd",
+						"type": "string"
+					},
+					{
+						"internalType": "uint120",
+						"name": "_polPremAmt",
+						"type": "uint120"
+					},
+					{
+						"internalType": "uint120",
+						"name": "_polCovAmt",
+						"type": "uint120"
+					},
+					{
+						"internalType": "string",
+						"name": "_polDuration",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "_polStatus",
+						"type": "string"
+					}
+				],
+				"name": "issuePolicy",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_policyID",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint120",
+						"name": "_premAmount",
+						"type": "uint120"
+					}
+				],
+				"name": "payPremium",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"name": "polClaimDetails",
+				"outputs": [
+					{
+						"internalType": "uint120",
+						"name": "claimAmt",
+						"type": "uint120"
+					},
+					{
+						"internalType": "string",
+						"name": "claimReason",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "claimStatus",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "polclaim",
+				"outputs": [
+					{
+						"internalType": "uint120",
+						"name": "claimAmt",
+						"type": "uint120"
+					},
+					{
+						"internalType": "string",
+						"name": "claimReason",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "claimStatus",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "poldetail",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "polHolName",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "polHoldAdd",
+						"type": "string"
+					},
+					{
+						"internalType": "uint120",
+						"name": "polPremAmt",
+						"type": "uint120"
+					},
+					{
+						"internalType": "uint120",
+						"name": "polCovAmt",
+						"type": "uint120"
+					},
+					{
+						"internalType": "string",
+						"name": "polDuration",
+						"type": "string"
+					},
+					{
+						"internalType": "string",
+						"name": "polStatus",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "claimID",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "premiumID",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "policyID",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "polpreium",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "policyID",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "premiumAmt",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint256",
+						"name": "premiumPaidAmt",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "premiumStatus",
+						"type": "string"
+					},
+					{
+						"internalType": "uint256",
+						"name": "premiumDate",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "premID",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_policyID",
+						"type": "uint256"
+					},
+					{
+						"internalType": "uint120",
+						"name": "_claimAmt",
+						"type": "uint120"
+					},
+					{
+						"internalType": "string",
+						"name": "_claimReason",
+						"type": "string"
+					}
+				],
+				"name": "submitClaim",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_policyID",
+						"type": "uint256"
+					},
+					{
+						"internalType": "string",
+						"name": "_policyStatus",
+						"type": "string"
+					}
+				],
+				"name": "updatePolicyStatus",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"marchlabs/CourseEndProject/insuranceLib.sol": "InsuranceAbstract"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"marchlabs/CourseEndProject/insuranceLib.sol": {
+			"keccak256": "0xcd83bc94a3b7c4995d28fba9cd04e69df0c878434ee9e4a97df35cd57a810511",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://e3272ece59f4ceb123948b8d4535fb134cc88dc621f0b3a293fe0f8ed9563ac0",
+				"dweb:/ipfs/QmYD7uVueqTxgEUHNcc3Y5wJmB8inhDrBMMT1YGHPy6Bag"
+			]
+		}
+	},
+	"version": 1
+}
