@@ -1,0 +1,56 @@
+// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.0;
+
+contract intellectualpropertyRegistration{
+
+    struct regRecord {
+        string patent;
+        string copyright;
+        string trademark;
+        string description;
+        address currOwner;
+        uint256 registrationTime;
+        address prevOwner;
+    }
+
+    mapping(uint256 => regRecord) private properties;
+    uint256 private propertyId;
+
+    event regProperty(uint256 id,string patent, address owner,string copyright,string description, uint256 registrationTime);
+    event transferOwnership(uint256 id,address from, address to, uint256 transferTime);
+
+    function registerProperty(string memory _patent,string memory _copyright,string memory _description,string memory _trademark) public {
+        require(bytes(_patent).length > 0, "Patent cannot be empty");
+
+        uint256 id = propertyId++;
+        properties[id] = regRecord({
+            patent: _patent,
+            copyright:_copyright,
+            trademark:_trademark,
+            description : _description,
+            currOwner: msg.sender,
+            registrationTime: block.timestamp,
+            prevOwner:address(0)
+            
+        });
+
+        emit regProperty(id,_patent, msg.sender,_copyright,_description, block.timestamp);
+    }
+
+    function getProperty(uint256 _id) public view returns (string memory, address,uint256,address, string memory ,string memory) {
+        regRecord memory record = properties[_id];
+        return (record.patent, record.currOwner, record.registrationTime,record.prevOwner,record.copyright,record.description);
+    }
+
+    function transferOwnershipOfProperty(uint256 _id, address _newOwner) public {
+        require(_newOwner != address(0), "New owner cannot be Blank");
+        regRecord storage record = properties[_id];
+        require(record.currOwner == msg.sender, "Only current owner can transfer");
+
+        record.prevOwner = record.currOwner;
+        record.currOwner = _newOwner;
+
+        emit transferOwnership(_id, record.currOwner,_newOwner,block.timestamp);
+    }
+
+}
